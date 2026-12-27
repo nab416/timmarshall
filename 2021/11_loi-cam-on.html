@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LỜI CẢM ƠN | Quyền lực của địa lý</title>
+<style>
+:root{color-scheme:light dark;--bg:#fbfcfc;--ink:#1d2426;--mut:#5d6b70;--line:#d6dfe1;--acc:#0f6674;--soft:#e9f1f2;--red:#b3261e}
+@media(prefers-color-scheme:dark){:root{--bg:#12181a;--ink:#dfe6e7;--mut:#93a3a8;--line:#2c383c;--acc:#6fc3d0;--soft:#1b2629;--red:#ff8a80}}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:1.125rem/1.7 Charter,"Bitstream Charter",Cambria,Georgia,"Noto Serif",serif;overflow-wrap:break-word}
+a{color:var(--acc)}
+a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid var(--acc);outline-offset:3px}
+.bar,.status,.pg,.n,.pn,.toc span,.how,figcaption,.x{font-family:system-ui,-apple-system,"Segoe UI",Roboto,"Noto Sans",sans-serif}
+.bar{position:sticky;top:0;z-index:2;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:0 20px;background:var(--bg);border-bottom:1px solid var(--line);font-size:.9rem}
+.bar a{text-decoration:none;padding:12px 0}
+.bar summary{cursor:pointer;padding:12px 0;color:var(--acc);white-space:nowrap}
+.bar ol{position:absolute;right:12px;top:100%;margin:0;padding:8px;list-style:none;background:var(--bg);border:1px solid var(--line);border-radius:6px;width:min(320px,calc(100vw - 24px));max-height:75vh;overflow:auto}
+.bar li a{display:block;padding:9px 12px;border-radius:4px}
+.bar li a[aria-current]{background:var(--soft);font-weight:600}
+main{max-width:44rem;margin:0 auto;padding:40px 20px 24px}
+.status{margin:0 0 8px;color:var(--mut);font-size:.9rem}
+h1{font-size:clamp(1.9rem,6vw,2.8rem);line-height:1.15;margin:0 0 1.4em;text-wrap:balance}
+p{margin:0 0 1.15em}
+p[id]{position:relative;scroll-margin-top:70px}
+p:target{background:var(--soft);box-shadow:0 0 0 8px var(--soft)}
+.n{font-size:.75rem;color:var(--mut);text-decoration:none;margin-right:.6em;font-variant-numeric:tabular-nums}
+.epi{margin:0 0 .4em;padding-left:20px;font-style:italic;color:var(--mut)}
+.epi+:not(.epi){margin-top:2em}
+.red{color:var(--red)}
+.note{margin:1.6em 0;padding:14px 18px;background:var(--soft);border-radius:6px;font-size:1rem;line-height:1.6}
+.pg{display:flex;align-items:center;gap:10px;margin:1.6em 0 1em;color:var(--mut);font-size:.75rem;scroll-margin-top:70px}
+.pg::after{content:"";flex:1;border-top:1px solid var(--line)}
+figure{margin:2em 0;text-align:center}
+figure button{display:block;width:100%;padding:0;border:0;background:none;cursor:zoom-in}
+figure img{display:block;width:auto;max-width:100%;height:auto;margin:0 auto;border-radius:4px}
+figure.tall img{max-height:85vh}
+figcaption{margin-top:10px;font-size:.9rem;line-height:1.5;color:var(--mut)}
+.icon{text-align:center}
+.pn{max-width:44rem;margin:0 auto;padding:24px 20px 56px;display:flex;justify-content:space-between;gap:20px}
+.pn a{text-decoration:none;max-width:48%}.pn small{display:block;color:var(--mut)}.pn .r{text-align:right;margin-left:auto}
+dialog{width:100vw;height:100dvh;max-width:none;max-height:none;margin:0;padding:0;border:0;background:#0b1012}
+dialog div{width:100%;height:100%;overflow:auto;display:flex}
+dialog img{margin:auto;width:auto;max-width:none;height:auto;min-width:min(100%,900px)}
+.x{position:fixed;top:12px;right:12px;padding:10px 16px;border:0;border-radius:6px;background:#fff;color:#111;font-size:.95rem;cursor:pointer}
+.home h1{margin-bottom:.2em}.by{font-size:1.25rem;color:var(--mut)}.how{font-size:1rem}
+.toc{list-style:none;margin:2em 0 0;padding:0;border-top:1px solid var(--line)}
+.toc a{display:flex;flex-wrap:wrap;justify-content:space-between;gap:2px 20px;padding:14px 0;border-bottom:1px solid var(--line);text-decoration:none}
+.toc span{color:var(--mut);font-size:.85rem}
+@media(min-width:62rem){p[id]>.n{position:absolute;left:-4.2rem;width:3rem;text-align:right;margin:0;line-height:1.9rem}}
+@media print{.bar,.pn,dialog{display:none}figure{break-inside:avoid}}
+h1{margin-bottom:.4em}.sub{color:var(--mut);margin-bottom:2em}main>h1+p:not(.sub):not(.by){margin-top:1.6em}
+.src{margin:0 0 2.4em;padding-left:20px;color:var(--mut)}
+blockquote{margin:1.6em 0;padding:16px 18px 1px;background:var(--soft);border-radius:6px}
+.brk{text-align:center;color:var(--mut);margin:2em 0}
+.fn{font:600 .7rem/1 system-ui,sans-serif;vertical-align:super;text-decoration:none;padding:6px 5px;margin:0 -2px}
+.fn,.notes li{scroll-margin-top:80px}
+.notes{margin-top:3.5em;padding-top:1.5em;border-top:1px solid var(--line);font-size:1rem;line-height:1.6}
+.notes h2{font-size:1.2rem;margin:0 0 1em}.notes ol{padding-left:1.6em;margin:0}.notes li{margin-bottom:1em}.notes li a{white-space:nowrap;padding:6px 0}
+.notes li:target,.fn:target{background:var(--soft);box-shadow:0 0 0 6px var(--soft)}
+.home{text-align:left}.cover{display:block;width:min(220px,60%);height:auto;margin:0 0 28px;border-radius:4px}
+dl{display:grid;grid-template-columns:auto 1fr;gap:4px 18px;margin:2.5em 0 1em;font:.9rem/1.6 system-ui,sans-serif}dt{color:var(--mut)}dd{margin:0}.tail{font:.85rem/1.6 system-ui,sans-serif;color:var(--mut)}
+</style>
+</head>
+<body>
+<header class="bar"><a href="index.html">Quyền lực của địa lý</a><details><summary>Mục lục</summary><ol><li><a href="00_loi-gioi-thieu.html">LỜI GIỚI THIỆU</a></li><li><a href="01_uc.html">Chương 1: ÚC</a></li><li><a href="02_iran.html">Chương 2: IRAN</a></li><li><a href="03_a-rap-saudi.html">Chương 3: Ả RẬP SAUDI</a></li><li><a href="04_vuong-quoc-anh.html">Chương 4: VƯƠNG QUỐC ANH</a></li><li><a href="05_hy-lap.html">Chương 5: HY LẠP</a></li><li><a href="06_tho-nhi-ky.html">Chương 6: THỔ NHĨ KỲ</a></li><li><a href="07_vung-sahel.html">Chương 7: VÙNG SAHEL</a></li><li><a href="08_ethiopia.html">Chương 8: ETHIOPIA</a></li><li><a href="09_tay-ban-nha.html">Chương 9: TÂY BAN NHA</a></li><li><a href="10_khong-gian.html">Chương 10: KHÔNG GIAN</a></li><li><a href="11_loi-cam-on.html" aria-current=page>LỜI CẢM ƠN</a></li></ol></details></header>
+<main>
+<h1>LỜI CẢM ƠN</h1>
+<p>Xin cảm ơn tất cả những người đã chia sẻ kiến thức và cho phép tôi được trích lời cũng như dành sự ủng hộ cho cuốn sách này: Tiến sĩ Alison Hudson, Mina Al- Oraibi, Tiến sĩ Anne-Marie Schleich, Tiến sĩ Sajjan Gohel, David Waywell, Ioannis Michaletos, John Saunders, Sarah Williams, Liam Morrissey, Jason Webster, Peter Bellerby. Tôi cũng xin cảm ơn các đại sứ quán và tổ chức quân sự đã chia sẻ thông tin, những cá nhân có đóng góp nhưng không muốn nêu tên do sự nhạy cảm chính trị. Xin cảm ơn đội ngũ tuyệt vời tại Elliott and Thompson: Jennie Condell, Pippa Crane, Marianne Thorndahl và Lorne Forsyth.</p>
+</main>
+<nav class="pn" aria-label="Chuyển phần"><a href="10_khong-gian.html"><small>Phần trước</small>Chương 10: KHÔNG GIAN</a></nav>
+<dialog><button type="button" class="x">Đóng</button><div><img alt=""></div></dialog>
+<script>
+const d=document.querySelector("dialog");
+if(d){const z=d.querySelector("img");
+document.querySelectorAll("figure button").forEach(b=>b.onclick=()=>{const i=b.querySelector("img");z.src=i.src;z.alt=i.alt;d.showModal()});
+d.querySelector(".x").onclick=()=>d.close();
+d.addEventListener("click",e=>{if(e.target!==z)d.close()});}
+try{const k="quyenluc:"+location.pathname.split("/").pop();if(!location.hash){const y=+localStorage.getItem(k);if(y>300)scrollTo(0,y)}
+let t;addEventListener("scroll",()=>{clearTimeout(t);t=setTimeout(()=>{try{localStorage.setItem(k,Math.round(scrollY))}catch(e){}},300)},{passive:true})}catch(e){}
+</script>
+</body>
+</html>
